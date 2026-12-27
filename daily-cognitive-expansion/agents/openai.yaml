@@ -1,0 +1,4 @@
+interface:
+  display_name: "每日认知拓展"
+  short_description: "每天探索一个适合自己的新知识，通过主动回忆与迁移练习建立理解"
+  default_prompt: "请用 $daily-cognitive-expansion 为我生成今天的认知拓展。"
